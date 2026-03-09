@@ -15,13 +15,9 @@
 4. Select **Block the connection** > Click **Next**.
 5. Name it "Block-Unused-Port" and Click **Finish**.
 
-# 🛡️ Windows Firewall Advanced Troubleshooting SOP
-
-In an enterprise IT environment, Firewall issues often block critical services like file sharing, VPNs, and remote access. This SOP outlines professional troubleshooting steps for advanced firewall cases.
-
 ---
 
-## 🛠️ Case 3: Enabling File & Printer Sharing (SMB Protocol)
+### 🛠️ Case 3: Enabling File & Printer Sharing (SMB Protocol)
 **Problem:** Users are unable to access shared network folders (Error: "Network path not found").
 **Logic:** The Firewall is blocking **Server Message Block (SMB)** and NetBIOS traffic, which are essential for internal file sharing.
 
@@ -37,7 +33,7 @@ In an enterprise IT environment, Firewall issues often block critical services l
 
 ---
 
-## 🛠️ Case 4: Fixing VPN Connectivity Failures (Port Configuration)
+### 🛠️ Case 4: Fixing VPN Connectivity Failures (Port Configuration)
 **Problem:** Remote employees (WFH) cannot establish a VPN connection to the office network.
 **Logic:** The local firewall is blocking specific ports required for **IPsec** or **PPTP** tunneling.
 
@@ -51,7 +47,7 @@ In an enterprise IT environment, Firewall issues often block critical services l
 
 ---
 
-## 🛠️ Case 5: Blocking a Malicious IP Address (Security Hardening)
+### 🛠️ Case 5: Blocking a Malicious IP Address (Security Hardening)
 **Problem:** A specific external IP address is identified as a threat or source of unauthorized login attempts.
 **Logic:** Using the **Scope** feature in Firewall rules to target and block specific Remote IP addresses.
 
@@ -63,15 +59,13 @@ In an enterprise IT environment, Firewall issues often block critical services l
 5.  In the **Action** window, select **Block the connection**.
 6.  Name the rule `Block-Malicious-IP-Source` and click **Finish**.
 
-# 🛡️ Firewall Case 6: Enabling Ping Response (ICMPv4)
+# 🛡️Case 6: Enabling Ping Response (ICMPv4)
 
 In an enterprise network, if you cannot `ping` a machine that is online, the Windows Firewall is likely blocking the **ICMP (Internet Control Message Protocol)** traffic. 
 
 ### 🔍 Problem Statement:
 - **Issue:** User/Admin gets "Request Timed Out" when pinging a remote or local workstation.
 - **Cause:** Inbound ICMP Echo Request is disabled in Windows Defender Firewall for security by default.
-
----
 
 ### 🛠️ Step-by-Step Resolution (SOP):
 
