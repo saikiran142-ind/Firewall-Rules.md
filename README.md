@@ -59,7 +59,7 @@
 5.  In the **Action** window, select **Block the connection**.
 6.  Name the rule `Block-Malicious-IP-Source` and click **Finish**.
 
-# 🛡️Case 6: Enabling Ping Response (ICMPv4)
+### 🛡️Case 6: Enabling Ping Response (ICMPv4)
 
 In an enterprise network, if you cannot `ping` a machine that is online, the Windows Firewall is likely blocking the **ICMP (Internet Control Message Protocol)** traffic. 
 
